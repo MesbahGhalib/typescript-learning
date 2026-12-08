@@ -130,6 +130,12 @@
         padding: 0.65rem 0.85rem;
       }
 
+      .lesson-description {
+        display: block;
+        color: var(--text-color);
+        font-size: 0.9em;
+      }
+
       a {
         color: var(--link-color);
         text-decoration-thickness: 0.08em;
@@ -211,6 +217,10 @@
           overflow-wrap: anywhere;
         }
 
+        .lesson-description {
+          color: #000;
+        }
+
         a::after {
           content: " (" attr(href) ")";
           font-size: 0.85em;
@@ -239,7 +249,12 @@
         </p>
         <p>Explore the TypeScript source for each topic below.</p>
         <ol>
-          <li><a href="./src/v1-module-config.ts">TypeScript configuration</a></li>
+          <li>
+            <a href="./src/v1-module-config.ts">
+              Typed functions
+              <span class="lesson-description">Explore a typed parameter and a void return.</span>
+            </a>
+          </li>
           <li><a href="./src/v2-union.ts">Union types</a></li>
           <li><a href="./src/v3-class-enum.ts">Classes and enums</a></li>
           <li><a href="./src/v4-generics.ts">Generics</a></li>
