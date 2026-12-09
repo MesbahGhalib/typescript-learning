@@ -49,6 +49,7 @@
         --focus-color: #2457c5;
         --footer-color: #5b6475;
         --divider-color: #d8deea;
+        --surface-shadow: 0 1rem 2.5rem rgb(23 32 51 / 8%);
       }
 
       @media (prefers-color-scheme: dark) {
@@ -63,6 +64,7 @@
           --focus-color: #a9c5ff;
           --footer-color: #b0bacb;
           --divider-color: #3a4659;
+          --surface-shadow: 0 1rem 2.5rem rgb(0 0 0 / 24%);
         }
       }
 
@@ -81,7 +83,7 @@
         padding: clamp(1.25rem, 5vw, 2rem);
         background: var(--surface-color);
         border-radius: 1rem;
-        box-shadow: 0 1rem 2.5rem rgb(23 32 51 / 8%);
+        box-shadow: var(--surface-shadow);
       }
 
       h1 {
